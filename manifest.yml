@@ -23,37 +23,37 @@ dependencies:
   source: https://github.com/Masterminds/glide/archive/v0.13.3.tar.gz
   source_sha256: 817dad2f25303d835789c889bf2fac5e141ad2442b9f75da7b164650f0de3fee
 - name: go
-  version: 1.26.11
-  uri: https://buildpacks.cloudfoundry.org/dependencies/go/go_1.26.11_linux_x64_cflinuxfs4_6464c100.tgz
-  sha256: 6464c1001a75dc467c0e1be7fde02d056ecde895c8a393c281d411042c17551b
+  version: 1.26.12
+  uri: https://buildpack-dependencies-test.s3.eu-central-1.amazonaws.com/dependencies/go/go_1.26.12_linux_x64_cflinuxfs4_bbe4e331.tgz
+  sha256: bbe4e331a2b15e645a86eb6db420042232f6d3ef3699868b54a6bae569158c5c
   cf_stacks:
   - cflinuxfs4
-  source: https://dl.google.com/go/go1.26.11.src.tar.gz
-  source_sha256: d44101b0ff27ed2a4c75ad46c17b9c74359209e2eb2ca7c9df6cb4fdb68e1969
+  source: https://dl.google.com/go/go1.26.12.src.tar.gz
+  source_sha256: 7ba849c2d7d0c485c79be44670a3693106e6c16adb373d8d50f92f5bd1003c01
 - name: go
-  version: 1.26.11
-  uri: https://buildpacks.cloudfoundry.org/dependencies/go/go_1.26.11_linux_x64_cflinuxfs5_363c2808.tgz
-  sha256: 363c2808baabaafeb5422746d6d24ad465575abc160a6354ccc173963960c029
+  version: 1.26.12
+  uri: https://buildpack-dependencies-test.s3.eu-central-1.amazonaws.com/dependencies/go/go_1.26.12_linux_x64_cflinuxfs5_2b5baf3f.tgz
+  sha256: 2b5baf3fdbda9355f61f0f1d794fb0314d9f10c10405b932a35a11a63cc22613
   cf_stacks:
   - cflinuxfs5
-  source: https://dl.google.com/go/go1.26.11.src.tar.gz
-  source_sha256: d44101b0ff27ed2a4c75ad46c17b9c74359209e2eb2ca7c9df6cb4fdb68e1969
+  source: https://dl.google.com/go/go1.26.12.src.tar.gz
+  source_sha256: 7ba849c2d7d0c485c79be44670a3693106e6c16adb373d8d50f92f5bd1003c01
 - name: go
-  version: 1.27.4
-  uri: https://buildpacks.cloudfoundry.org/dependencies/go/go_1.27.4_linux_x64_cflinuxfs4_a3abf87b.tgz
-  sha256: a3abf87b5f7cf29e68018d41763b9678428e39a75b38358b910700f814a9387d
+  version: 1.27.5
+  uri: https://buildpack-dependencies-test.s3.eu-central-1.amazonaws.com/dependencies/go/go_1.27.5_linux_x64_cflinuxfs4_c039fe52.tgz
+  sha256: c039fe524297fdb5df78284730f7d6bc713414bfb9a23474914a0c7f4c6b1ce6
   cf_stacks:
   - cflinuxfs4
-  source: https://dl.google.com/go/go1.27.4.src.tar.gz
-  source_sha256: 73cfb8571aec0c01177687db87163d46aa20e9779672772891aa17654d9a6099
+  source: https://dl.google.com/go/go1.27.5.src.tar.gz
+  source_sha256: 72b8bac669666b1a72706f0703babf8936f316183afd4cdc479adb2a59b34779
 - name: go
-  version: 1.27.4
-  uri: https://buildpacks.cloudfoundry.org/dependencies/go/go_1.27.4_linux_x64_cflinuxfs5_96125a5d.tgz
-  sha256: 96125a5df08595e465583c0dfee42445f9c4871185a389673671cb71bf050ea3
+  version: 1.27.5
+  uri: https://buildpack-dependencies-test.s3.eu-central-1.amazonaws.com/dependencies/go/go_1.27.5_linux_x64_cflinuxfs5_ddfb545c.tgz
+  sha256: ddfb545c2ecd3d803180116d3aa8ffd12524ecd3e894be23994f93f6c3280ece
   cf_stacks:
   - cflinuxfs5
-  source: https://dl.google.com/go/go1.27.4.src.tar.gz
-  source_sha256: 73cfb8571aec0c01177687db87163d46aa20e9779672772891aa17654d9a6099
+  source: https://dl.google.com/go/go1.27.5.src.tar.gz
+  source_sha256: 72b8bac669666b1a72706f0703babf8936f316183afd4cdc479adb2a59b34779
 - name: godep
   version: '80'
   uri: https://buildpacks.cloudfoundry.org/dependencies/godep/godep_80_linux_x64_cflinuxfs4_20fea317.tgz
