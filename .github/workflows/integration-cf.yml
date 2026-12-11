@@ -47,6 +47,17 @@ jobs:
       - uses: cloudfoundry/k8s-deployment/.github/actions/setup-cf@main
         with:
           github-token: ${{ github.token }}
+      - name: Allow app containers to reach in-cluster services
+        # Switchblade builds its per-space security group from addresses resolved on the
+        # runner, where tcp.127-0-0-1.nip.io is 127.0.0.1. Inside KinD, CoreDNS rewrites
+        # *.127-0-0-1.nip.io to the Istio gateway service (10.96.0.0/16, KinD's default
+        # service subnet), which those rules block. That breaks the TCP routes the
+        # Dynatrace and Proxy specs use to reach their helper apps.
+        run: |
+          echo '[{"protocol":"all","destination":"10.96.0.0/16"}]' > kind-services-asg.json
+          cf create-security-group kind-services kind-services-asg.json
+          cf bind-staging-security-group kind-services
+          cf bind-running-security-group kind-services
       - name: Create CF space
         run: |
           cf create-org pivotal
